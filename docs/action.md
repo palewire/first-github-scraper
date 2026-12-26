@@ -19,11 +19,11 @@ This page will display a log of the Action we configure.
 
 Let's start by running a simple workflow as a test. In the "Simple workflow," click the "Configure" button
 
-![github actions page](./_static/action-sample-workflow.png)  
+![github actions page](./_static/action-sample-workflow.png)
 
 Let's rename this workflow file `test.yml`, like so:
 
-![github actions page](./_static/action-sample-name.png)  
+![github actions page](./_static/action-sample-name.png)
 
 Without changing anything, push the green "Start commit" button.
 
@@ -43,8 +43,8 @@ Navigate back to the "Actions" tab.
 
 ![actions tab again](_static/actions-tab-again.png)
 
-Notice that it logged the first run of the template workflow you just created. 
-<!-- 
+Notice that it logged the first run of the template workflow you just created.
+<!--
 ![note GitHub logged our first workflow](./_static/actions-log.png)  OUTDATED IMG-->
 
 Click on "create workflow" next to the green check.
@@ -101,7 +101,7 @@ jobs:
           echo test, and deploy your project.
 ```
 
-This Action is triggered when there is a "pull" or a "push" to the repository's `main` branch. This Action just ran when we pushed our commit to the repository. These events are defined by this portion of the workflow. 
+This Action is triggered when there is a "pull" or a "push" to the repository's `main` branch. This Action just ran when we pushed our commit to the repository. These events are defined by this portion of the workflow.
 
 ```{code-block} yaml
 :emphasize-lines: 6-11
@@ -227,7 +227,7 @@ jobs:
           echo test, and deploy your project.
 ```
 
-The second step, "Run actions/checkout@v2," specified that this step ran v2 of the actions/checkout action. We need to use the checkout action any time our workflow file runs agains the repository's code. This was defined by this portion of the workflow file.
+The second step, "Run actions/checkout@v2," specified that this step ran v2 of the actions/checkout action. We need to use the checkout action any time our workflow file runs against the repository's code. This was defined by this portion of the workflow file.
 
 ```{code-block} yaml
 :emphasize-lines: 24-26
@@ -313,7 +313,7 @@ jobs:
 
 ## Customize the workflow (with `pip` and Google Colab)
 
-<!-- CREATE NEW BLANK WORKFLOW TO START WIRTING NEW ACTION FILE  -->
+<!-- CREATE NEW BLANK WORKFLOW TO START WRITING NEW ACTION FILE  -->
 
 Now, we'll create a similar workflow to trigger the run of our scraper at a particular interval.
 
@@ -409,7 +409,7 @@ jobs:
     steps:
 ```
 
-Next, we will tell the virtual machine that is hosting this Action to install Python 3, along with the libraries our scraper will use. 
+Next, we will tell the virtual machine that is hosting this Action to install Python 3, along with the libraries our scraper will use.
 
 The `name` keyword denotes the title we give the step.
 
@@ -421,7 +421,7 @@ The `run` keyword tells the job to execute a command on the runner.
 For those who are running scraper notebooks on Collab or Jupyter Lab Desktop apps see below. If you are using your scraper locally with uv skip to next section
 ```
 
-Remember the imports for the scraper, your actions file will need to direct Github Actions to install them. 
+Remember the imports for the scraper, your actions file will need to direct Github Actions to install them.
 
 ```{code-block} yaml
 :emphasize-lines: 12-16
@@ -443,7 +443,7 @@ jobs:
     - run: pip install notebook requests bs4
 ```
 
-Now that we have all the requirements installed, let's run the code. Let's `name` this step `Run scraper` since we will `run` the notebook using the `jupyter execute scrape.ipynb` command. 
+Now that we have all the requirements installed, let's run the code. Let's `name` this step `Run scraper` since we will `run` the notebook using the `jupyter execute scrape.ipynb` command.
 
 ```{code-block} yaml
 :emphasize-lines: 17-18
@@ -467,9 +467,9 @@ jobs:
       run: jupyter execute scrape.ipynb
 ```
 
-Let's commit this workflow to our repository. 
+Let's commit this workflow to our repository.
 
-Similar to how we committed our previous test workflow, let's click the green "Start commit." 
+Similar to how we committed our previous test workflow, let's click the green "Start commit."
 
 Write a message for this commit — something like "create workflow" — and press the green "Commit new file" button.
 
@@ -517,13 +517,13 @@ git pull origin main
 
 Open the directory in a code editor and navigate to the workflow file we created called `main.yml` in the `.github/workflows` directory.
 
-Select **everything** in the `main.yml` workflow file and **delete it**. We will write steps to iteratively build the workflow. 
+Select **everything** in the `main.yml` workflow file and **delete it**. We will write steps to iteratively build the workflow.
 
-CREATE A NEW BLANK WORKFLOW THIS TIME TO START WRITING NEW ACTION FILE FOR SCRAPING 
+CREATE A NEW BLANK WORKFLOW THIS TIME TO START WRITING NEW ACTION FILE FOR SCRAPING
 -->
 
 ```{note}
-For those who are running the scraper locally with uv. 
+For those who are running the scraper locally with uv.
 ```
 
 ```{code-block} yaml
@@ -553,7 +553,7 @@ jobs:
 GitHub has a detailed explanation of every keyword in the workflow on [this](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#understanding-the-workflow-file) page.
 ```
 
-Now that we have all the requirements installed, let's run the code. Let's `name` this step `Run scraper` since we will `run` the notebook using the `uv run jupyter execute scrape.ipynb` command. 
+Now that we have all the requirements installed, let's run the code. Let's `name` this step `Run scraper` since we will `run` the notebook using the `uv run jupyter execute scrape.ipynb` command.
 
 ```{code-block} yaml
 :emphasize-lines: 20-21

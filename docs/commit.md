@@ -1,6 +1,6 @@
 # Saving the data
 
-This chapter will walk you through saving the data in your repository and spotting and fixing common errors.  
+This chapter will walk you through saving the data in your repository and spotting and fixing common errors.
 
 ```{contents} Sections
   :depth: 1
@@ -9,13 +9,13 @@ This chapter will walk you through saving the data in your repository and spotti
 
 ## Log the result
 
-In your repo, navigate to the `main.yml` file in the `.github/workflows` directory. 
+In your repo, navigate to the `main.yml` file in the `.github/workflows` directory.
 
 Click the pencil icon on top of the file to edit it.
 
 ![github action edit yml file](./_static/commit-edit-pencil.png)
 
-We will add commands to this file to ask GitHub to save the results of the scraper. 
+We will add commands to this file to ask GitHub to save the results of the scraper.
 
 We will accomplish this by instructing the Action to `add`, `commit` and `push` changes after the scraper runs, so they will show up in our repository. This is very similar to the commands you would write to push local changes on your computer to GitHub, either using GitHub Desktop or the command line.
 
@@ -38,17 +38,17 @@ jobs:
       with:
         python-version: '3.9'
     - run: pip install notebook requests bs4
-    
+
     - name: Run scraper
       run: jupyter execute scrape.ipynb
-    
-    - name: Add and commit	
+
+    - name: Add and commit
       run: |
-        git add .	
-        git config user.name "Automated"	
-        git config user.email "actions@users.noreply.github.com"	
-        git commit -m "Latest data" 	
-    - name: Push	
+        git add .
+        git config user.name "Automated"
+        git config user.email "actions@users.noreply.github.com"
+        git commit -m "Latest data"
+    - name: Push
       run: git push
 ```
 
@@ -58,11 +58,11 @@ Let's save these changes. Click on the green "Start commit" button, add a messag
 
 ## Update repository settings
 
-Normally, when you commit and push changes to your repository, either using GitHub Desktop (like we did in Step 1) or using the command line, GitHub knows that it's OK to accept those changes, since you are logged in to your account. 
+Normally, when you commit and push changes to your repository, either using GitHub Desktop (like we did in Step 1) or using the command line, GitHub knows that it's OK to accept those changes, since you are logged in to your account.
 
 However, when GitHub Actions runs a workflow on a virtual computer, your repository automatically rejects the commits by default. We need to change this setting, so your repository accepts commits from the Actions you run.
 
-Head over the settings tab of your repository. 
+Head over the settings tab of your repository.
 ![repo settings](./_static/commit-settings.png)
 
 From the menu bar on the right, choose "Actions" and then "General."
@@ -87,7 +87,7 @@ After the Action has run, go to the "Code" tab on GitHub, and notice a new `warn
 ![github actions success see logged file in repo](./_static/actions-success-final.png)
 
 ```{note}
-When the Action runs, it saves the data files to GitHub. The next time you want to make modifications to your code in the repository, you'll first need to pull the most recent changes from the remote branch on GitHub to your computer before committing and pushing any more changes. 
+When the Action runs, it saves the data files to GitHub. The next time you want to make modifications to your code in the repository, you'll first need to pull the most recent changes from the remote branch on GitHub to your computer before committing and pushing any more changes.
 
 Use the `git fetch` and `git pull` commands from the command line.
 ```
@@ -103,20 +103,20 @@ Github will email you when your action fails. It can happen quite often!
 
 ![github email fail](./_static/commit2.png)
 
-To find out what went wrong with your action, click into your job. 
+To find out what went wrong with your action, click into your job.
 
 ![github action fail](./_static/commit3.png)
 
-This action failed because there was nothing to commit when your scrape notebook `scrape.ipynb` ran for the second time. 
-If the site you want to scrape updates sporadically, having nothing new to commit from every scrape won't be an issue. Let's find a way to allow Github Actions to succeed even if there is nothing to commit. 
+This action failed because there was nothing to commit when your scrape notebook `scrape.ipynb` ran for the second time.
+If the site you want to scrape updates sporadically, having nothing new to commit from every scrape won't be an issue. Let's find a way to allow Github Actions to succeed even if there is nothing to commit.
 
 ## Add an action from Github Marketplace
 
 We can easily change a few lines in our code to make sure an action succeeds regardless of an actual commit. However, common actions used in workflows can be found in the Github Actions [Marketplace](https://github.com/marketplace?type=actions). These actions have more options that will be useful for us later on.
 
-Let's use [this](https://github.com/marketplace/actions/add-commit) Github Action to add and commit our work. 
+Let's use [this](https://github.com/marketplace/actions/add-commit) Github Action to add and commit our work.
 
-The [examples](https://github.com/marketplace/actions/add-commit#examples) section will show you how to add this action to your existing workflow. 
+The [examples](https://github.com/marketplace/actions/add-commit#examples) section will show you how to add this action to your existing workflow.
 
 Go to your actions file and replace the `Add and commit` section with the following. We are giving a new `id` attribute to the step.
 
@@ -132,9 +132,8 @@ Go to your actions file and replace the `Add and commit` section with the follow
 
 ## Check your work
 
-Run the action one more time and make sure the issue is fixed. 
+Run the action one more time and make sure the issue is fixed.
 
 ![github action success](./_static/commit4-copy.png)
 
-Great! Now your scraper is 🌟automated🌟. You will receive an email associated with your GitHub account if the action fails for whatever reason. We can "set it and forget it," but it's likely that you want to know when data is updated. In the next chapter we will go over how to integrate Slack into your actions file for customized alerts. 
-
+Great! Now your scraper is 🌟automated🌟. You will receive an email associated with your GitHub account if the action fails for whatever reason. We can "set it and forget it," but it's likely that you want to know when data is updated. In the next chapter we will go over how to integrate Slack into your actions file for customized alerts.
