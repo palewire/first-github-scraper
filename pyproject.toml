@@ -7,7 +7,7 @@ name = "first-github-scraper"
 version = "1.0.0"
 description = "An introduction to free, automated web scraping with GitHub’s powerful Actions framework"
 readme = "README.md"
-requires-python = "==3.13.*"
+requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
     "sphinx",
@@ -18,14 +18,17 @@ dependencies = [
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
 ]
 
 [dependency-groups]
 dev = [
-    "jupyterlab",
-    "requests",
     "bs4",
+    "jupyterlab",
+    "pre-commit",
+    "requests",
+    "ruff",
 ]
 
 [tool.setuptools]
