@@ -33,7 +33,7 @@ JupyterLab is required to run the `.ipynb` notebook file. We can tell `requests`
 
 By default, Python's third-party packages are installed in a shared folder somewhere in the depths of your computer. Unless told otherwise, every Python project will draw from this common pool of programs.
 
-To run this notebook locally on your computer check out [section 2]((https://palewi.re/docs/first-github-scraper/scrape-locally.html)) of this documentation. Section 2 and 3 are interchangeable - whether you would want to run this locally or on a web browser (which is covered on this section) is up to you.
+To run this notebook locally on your computer check out [section 2](https://palewi.re/docs/first-github-scraper/scrape-locally.html) of this documentation. Section 2 and 3 are interchangeable - whether you would want to run this locally or on a web browser (which is covered on this section) is up to you.
 
 A simpler way to run a notebook without installing Python and its libraries is to use [Google Colab](https://colab.research.google.com/). Google Colab is a product from Google Research that allows you to run Python code in your browser - and it's free! It's an easy way to start using Jupyter notebook without having to install all its requirements.
 

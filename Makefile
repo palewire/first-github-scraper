@@ -14,7 +14,7 @@ lint:
 	uv run pre-commit run --all-files
 
 build:
-	uv run sphinx-build -b html docs docs/_build
+	uv run sphinx-build -W -b html docs docs/_build
 
 check: lint build
 

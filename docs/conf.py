@@ -22,3 +22,5 @@ html_baseurl = "https://palewi.re/docs/first-github-scraper/"
 html_static_path = ["_static"]
 
 pygments_style = "sphinx"
+
+myst_heading_anchors = 2

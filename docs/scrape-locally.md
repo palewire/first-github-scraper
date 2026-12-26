@@ -21,7 +21,7 @@ The routine is trained to download [WARN Act](https://en.wikipedia.org/wiki/Work
 If you’re interested in getting more involved with tracking WARN Act notices, investigate the [scraping system maintained by Stanford’s Big Local News](https://github.com/biglocalnews/warn-scraper) project. It scrapes filings from dozens of different state websites, consolidating them into a single file. That process is automated via, you guessed it, a [GitHub Action](https://github.com/biglocalnews/warn-github-flow).
 ```
 
-There are different ways to run and test this scraper. This section will show you how to install Python tools on your computer to run this locally. If you want to learn how to run this notebook without installing them, [skip to section 3]((https://palewi.re/docs/first-github-scraper/scrape.html)).
+There are different ways to run and test this scraper. This section will show you how to install Python tools on your computer to run this locally. If you want to learn how to run this notebook without installing them, [skip to section 3](https://palewi.re/docs/first-github-scraper/scrape.html).
 
 ## Install uv
 
