@@ -13,7 +13,7 @@ The mechanics of how to devise a web scraper are beyond the scope of this class.
 
 ![ire class](_static/scraper-ire.png)
 
-A completed, simplified version of IRE’s scraper is available at [github.com/palewire/first-github-scraper](https://www.github.com/palewire/first-github-scraper/). 
+A completed, simplified version of IRE’s scraper is available at [github.com/palewire/first-github-scraper](https://www.github.com/palewire/first-github-scraper/).
 
 The routine is trained to download [WARN Act](https://en.wikipedia.org/wiki/Worker_Adjustment_and_Retraining_Notification_Act_of_1988) notices [posted](https://www.dllr.state.md.us/employment/warn.shtml) by the state of Maryland’s Department of Labor. The list is updated when companies based in the state disclose a mass layoff. Business reporters frequently use notices like these to report when plants close and workers lose jobs.
 
@@ -48,13 +48,13 @@ This will open up the notebook on your browser. First, let's make sure to save a
 
 ## Run the scraper
 
-Notebooks are composed of "cells" in which you can add your code. You have to execute each line of code in your cell by "running" the cell. You can do this in many ways. Try clicking the play button on the left side of the cell. If you are familiar with Jupyter notebooks, you'll find that keyboard shortcuts like SHIFT + ENTER will work on the cell as well. You can also run the notebook from top to bottom all at once by clicking on Runtime --> Run all. Notice our last cell, which creates a warn-data.csv. Click on the folder icon at the bottom of left panel to see your file. 
+Notebooks are composed of "cells" in which you can add your code. You have to execute each line of code in your cell by "running" the cell. You can do this in many ways. Try clicking the play button on the left side of the cell. If you are familiar with Jupyter notebooks, you'll find that keyboard shortcuts like SHIFT + ENTER will work on the cell as well. You can also run the notebook from top to bottom all at once by clicking on Runtime --> Run all. Notice our last cell, which creates a warn-data.csv. Click on the folder icon at the bottom of left panel to see your file.
 
 
 ![collab notebook ](_static/scraper-collab-notebook.png)
 
 
-You should see a new file named `warn-data.csv` created by the scraper. Clicking on the Mount Drive icon on the top of the folder panel will create a new cell in your notebook. If you run the cell, it will create a link to your Google Drive and allow you to drag your output into Drive. You can also download the csv to your computer by right clicking on the csv file. 
+You should see a new file named `warn-data.csv` created by the scraper. Clicking on the Mount Drive icon on the top of the folder panel will create a new cell in your notebook. If you run the cell, it will create a link to your Google Drive and allow you to drag your output into Drive. You can also download the csv to your computer by right clicking on the csv file.
 
 
 Open it in the spreadsheet program of your choice. You should see the data from [Maryland’s site](https://www.dllr.state.md.us/employment/warn.shtml) structured and ready to analyze.
@@ -62,12 +62,12 @@ Open it in the spreadsheet program of your choice. You should see the data from 
 
 ## Save to GitHub
 
-Now we'll log our work in our repository using GitHub Desktop. First let's download the files we want to keep in our repository. Go to your Google Drive page, right click and download your scraper notebook. It should be an `ipynb` file. 
+Now we'll log our work in our repository using GitHub Desktop. First let's download the files we want to keep in our repository. Go to your Google Drive page, right click and download your scraper notebook. It should be an `ipynb` file.
 
 Open your desktop and click on "View the files of your repository in Finder". Drag the downloaded scrape.ipynb file to the folder. You will see the file in the right panel. You can leave a specific commit message (as a default it will say "Create scrape.ipynb"). Click on "Commit to main". Then click "Push to origin".
 
 ![github desktop](_static/scraper-github.png)
 
-Now you will see your scraper in your Github repository. 
+Now you will see your scraper in your Github repository.
 
 Next we'll learn how to create a GitHub Action that can automatically run your scraper every day.

@@ -1,4 +1,4 @@
-# Scrape data locally 
+# Scrape data locally
 
 This chapter will guide you through the process of adding a Python web scraper to your repository.
 
@@ -21,7 +21,7 @@ The routine is trained to download [WARN Act](https://en.wikipedia.org/wiki/Work
 If you’re interested in getting more involved with tracking WARN Act notices, investigate the [scraping system maintained by Stanford’s Big Local News](https://github.com/biglocalnews/warn-scraper) project. It scrapes filings from dozens of different state websites, consolidating them into a single file. That process is automated via, you guessed it, a [GitHub Action](https://github.com/biglocalnews/warn-github-flow).
 ```
 
-There are different ways to run and test this scraper. This section will show you how to install Python tools on your computer to run this locally. If you want to learn how to run this notebook without installing them, [skip to section 3]((https://palewi.re/docs/first-github-scraper/scrape.html)). 
+There are different ways to run and test this scraper. This section will show you how to install Python tools on your computer to run this locally. If you want to learn how to run this notebook without installing them, [skip to section 3]((https://palewi.re/docs/first-github-scraper/scrape.html)).
 
 ## Install uv
 
@@ -43,7 +43,7 @@ Open-source projects are changing every day and such conflicts are common, espec
 
 Programmers solve this problem by creating a [virtual environment](https://docs.python.org/3/tutorial/venv.html) for each project, which isolates the code into a discrete, independent container that does not rely on the global environment.
 
-Strictly speaking, working within a virtual environment is not required. At first it might even feel like a hassle, but in the long run you will be glad you did it. 
+Strictly speaking, working within a virtual environment is not required. At first it might even feel like a hassle, but in the long run you will be glad you did it.
 
 ```{note}
 You don’t have to take our word for it, you can read discussions on [StackOverflow](https://conda.io/docs/index.html) and [Reddit](https://www.reddit.com/r/Python/comments/2qq1d9/should_i_always_use_virtualenv/).
@@ -99,7 +99,7 @@ Save yourself some hassle by copying and pasting the command. There’s no shame
 
 When you invoke the `install` command, `uv` checks for an existing virtual environment connected to your project’s directory. Finding none, it creates a new environment and installs your packages into it.
 
-The packages we’ve requested are downloaded and installed from the [Python Package Index](https://pypi.org/), an open directory of free tools. Each of our programs has a page there. For instance, JupyterLab is indexed at [pypi.org/project/jupyterlab](https://pypi.org/project/jupyterlab/). 
+The packages we’ve requested are downloaded and installed from the [Python Package Index](https://pypi.org/), an open directory of free tools. Each of our programs has a page there. For instance, JupyterLab is indexed at [pypi.org/project/jupyterlab](https://pypi.org/project/jupyterlab/).
 
 When the installation finishes, two files will be added to your project directory: `pyproject.toml` and `uv.lock`. Open them in a text editor and you’ll see how they describe your project’s Python requirements.
 
@@ -166,7 +166,7 @@ git commit -m "First commit"
 ```
 
 ````{warning}
-If this is your first time using Git, you may be prompted to configure you name and email. If so, take the time now. 
+If this is your first time using Git, you may be prompted to configure you name and email. If so, take the time now.
 
 ```bash
 git config --global user.email "your@email.com"
@@ -182,7 +182,7 @@ First, the command asks for the name of the remote repository where you’d like
 
 Second, you need to provide the [branch](https://en.wikipedia.org/wiki/Branching_(version_control)) of the code you’d like to synchronize. Branching is a tool for maintaining parallel versions of your code within the same repository. We won't get that sophisticated in this tutorial, so you can stick to the default code branch, which is called `main`.
 
-Taking all that into account, the command to push local changes to GitHub is typically the following. Try it. 
+Taking all that into account, the command to push local changes to GitHub is typically the following. Try it.
 
 ```bash
 git push origin main

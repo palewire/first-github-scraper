@@ -41,7 +41,7 @@ Head over to the GitHub Desktop website at [desktop.github.com](https://desktop.
 
 ![GitHub Desktop page](_static/repo-github-desktop-page.png)
 
-Next, depending on the type of computer you're using — a Mac or a PC — download the software. 
+Next, depending on the type of computer you're using — a Mac or a PC — download the software.
 
 Depending on the directory you downloaded GitHub Desktop to, you should see a newly downloaded zipped folder. Opening it will reveal the GitHub Desktop application.
 
@@ -89,7 +89,7 @@ Click on the blue "Clone" button.
 
 ![GitHub Desktop final clone](_static/repo-github-desktop-clone-final.png)
 
-GitHub Desktop will clone the repository, and you will be taken to a screen that looks like this. Note, in the top left corner is the name of the repository we are currently in. 
+GitHub Desktop will clone the repository, and you will be taken to a screen that looks like this. Note, in the top left corner is the name of the repository we are currently in.
 
 ![GitHub Desktop success](_static/repo-github-desktop-success.png)
 
@@ -200,4 +200,3 @@ Use `cd` to move into the directory, where we can begin work.
 ```bash
 cd my-first-github-scraper
 ```
-
